@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.local
+*.key
+credentials.json
+client_secret*.json
+token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated media (large binaries — store on cloud if needed)
+series/*/episodes/*/images/
+series/*/episodes/*/videos/
+series/*/episodes/*/audio/
+series/*/episodes/*/final.mp4
+series/*/episodes/*/*.mp4
+series/*/episodes/*/*.wav
+series/*/episodes/*/*.mp3
+series/*/episodes/*/*.png
+series/*/episodes/*/*.jpg
+
+# Keep state/structure files
+!series/*/episodes/*/STATE.md
+!series/*/episodes/*/metadata.json
+!series/*/episodes/*/subtitles.srt
+!series/*/episodes/*/shots.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
