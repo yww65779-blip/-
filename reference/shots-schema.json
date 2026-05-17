@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI Manga Drama Shot List",
+  "type": "object",
+  "required": ["episode_id", "total_duration_sec", "shots"],
+  "properties": {
+    "episode_id": {"type": "string", "pattern": "^ep\\d{3}$"},
+    "total_duration_sec": {"type": "integer", "minimum": 180, "maximum": 720},
+    "shots": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 40,
+      "items": {
+        "type": "object",
+        "required": ["shot_id", "scene_id", "duration_sec", "camera", "characters", "location", "lighting", "mood", "action"],
+        "properties": {
+          "shot_id": {"type": "string", "pattern": "^s\\d{3}$"},
+          "scene_id": {"type": "integer", "minimum": 1},
+          "duration_sec": {"type": "number", "minimum": 2, "maximum": 12},
+          "camera": {
+            "type": "string",
+            "enum": [
+              "close-up", "extreme-close-up", "medium", "wide", "extreme-wide",
+              "over-the-shoulder", "tracking", "dolly-in", "dolly-out",
+              "dutch-angle", "low-angle", "high-angle", "pov"
+            ]
+          },
+          "characters": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "lowercase character ids matching characters/*.md filenames"
+          },
+          "location": {"type": "string"},
+          "lighting": {"type": "string"},
+          "mood": {"type": "string"},
+          "action": {"type": "string"},
+          "dialogue": {
+            "type": "object",
+            "properties": {
+              "speaker": {"type": "string"},
+              "text_en": {"type": "string"},
+              "emotion": {"type": "string"}
+            }
+          },
+          "sound_fx": {"type": "array", "items": {"type": "string"}},
+          "notes": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+elevenlabs>=1.0.0
+volcengine>=1.0.140
+tenacity>=8.2.0

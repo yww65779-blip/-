@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/*)",
+      "Bash(python3 scripts/*)",
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(ffprobe:*)",
+      "Bash(ls:*)",
+      "Bash(find:*)",
+      "Bash(cat series/*)",
+      "Bash(cat reference/*)",
+      "Bash(mkdir:*)",
+      "Bash(cp:*)",
+      "Bash(mv series/*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Read(./**)",
+      "Write(series/**)",
+      "Write(reference/**)",
+      "Write(scripts/**)",
+      "Write(.claude/**)",
+      "Edit(series/**)",
+      "Edit(reference/**)",
+      "Edit(scripts/**)",
+      "Edit(.claude/**)",
+      "Edit(CLAUDE.md)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(git push --force:*)",
+      "Read(.env)",
+      "Read(**/.env)",
+      "Read(**/*credentials*)",
+      "Read(**/*secret*)"
+    ]
+  },
+  "env": {
+    "PYTHONUNBUFFERED": "1"
+  }
+}
