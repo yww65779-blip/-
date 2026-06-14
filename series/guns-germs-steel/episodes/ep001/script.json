@@ -1,0 +1,195 @@
+{
+  "episode": {
+    "number": 1,
+    "title": "168 Men vs. an Empire: The Afternoon That Ended the Inca",
+    "knowledge_point": "西班牙人靠钢铁、马匹、枪炮和文字这些'直接优势',让 168 人在一个下午击垮了 8 万印加大军——但真正的杀手是看不见的病菌。",
+    "hook": "On the afternoon of November 16th, 1532, a hundred and sixty-eight men walked into a city defended by eighty thousand soldiers. By sunset, the eighty thousand were broken, their emperor was in chains, and not one of the hundred and sixty-eight was dead.",
+    "closing_question": "真正摧毁印加的武器,在皮萨罗到达数年前就已经先动手了——它是什么?为什么是西班牙人带着它,而印加人却没有任何东西可以送回去?",
+    "style": "C — flat textured screenprint / risograph, 3-color (deep teal / ochre / cream)",
+    "est_total_sec": 478
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "narration": "On the afternoon of November 16th, 1532, a hundred and sixty-eight men walked into a city defended by eighty thousand soldiers. By sunset, the eighty thousand were broken, their emperor was in chains, and not one of the hundred and sixty-eight was dead.",
+      "duration_sec": 23,
+      "visual_cn": "高角度俯瞰,前景一小撮披甲剪影穿过空旷石广场,上方三分之二铺满梯田山坡的密集人群剪影,极度悬殊,下方留白给字幕。",
+      "prompt_en": "High-angle wide shot. In the lower foreground, a small tight cluster of a dozen armored figures as bold dark silhouettes crossing an empty pale stone plaza. The upper two-thirds of the frame filled with an immense dense mass of countless tiny silhouetted figures covering terraced hillsides, dwarfing the small group, empty pale plaza as negative space in the lower center, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 2,
+      "narration": "This is the story of how that was even possible. And the answer doesn't just explain one battle. It reaches all the way back to the shape of the world itself.",
+      "duration_sec": 13,
+      "visual_cn": "居中特写,一顶西班牙钢盔作平面剪影图标,一点冷光,大面积留白,海报式。",
+      "prompt_en": "Centered close-up of a single Spanish morion helmet as a bold flat silhouette icon, one small hard glint of light, vast plain background as negative space, quiet ominous poster mood, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 3,
+      "narration": "In 1532, the Inca ruled the largest empire on the planet. It ran more than three thousand miles down the spine of the Andes — paved roads, terraced mountains, storehouses full of grain, temples sheathed in gold.",
+      "duration_sec": 20,
+      "visual_cn": "平视广角,层叠安第斯梯田,一条笔直石路蜿蜒向远处山脊上的小神庙,秩序与壮阔,顶部天空留白。",
+      "prompt_en": "Eye-level wide shot of layered Andean mountain terraces with a single straight stone road winding into the distance toward a small temple on a far ridge, grand orderly civilization, large sky as negative space at top, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 4,
+      "narration": "At its head stood Atahualpa — a living god to his people. He had just won a brutal civil war for the throne, and he sat at Cajamarca surrounded by eighty thousand battle-hardened troops, carried on a litter of solid gold.",
+      "duration_sec": 22,
+      "visual_cn": "居中中景,皇帝坐在金轿上的剪影,羽冠,高于一圈随从剪影,威严,赭金点缀,周围留白。",
+      "prompt_en": "Centered medium shot of an emperor figure seated high on a golden litter as a bold silhouette, ornate feathered headdress, raised above a ring of attendant silhouettes, majestic and imposing, ochre and gold accents, negative space around the figure, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 5,
+      "narration": "Facing him: Francisco Pizarro. The illiterate son of a pig farmer, turned soldier of fortune. He had a hundred and sixty-eight men, no reinforcements, and no way home. They were hundreds of miles inland, surrounded, and most of them were terrified.",
+      "duration_sec": 22,
+      "visual_cn": "平视中景,一名披甲征服者剪影立于石门洞内向外窥探,身后阴影里一小群士兵剪影等待,逼仄紧张,明亮门口作留白。",
+      "prompt_en": "Eye-level medium shot of a lone armored conquistador figure as a dark silhouette in a stone doorway peering outward, a small cluster of soldier silhouettes waiting behind him in shadow, tense and confined, a bright doorway opening as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 6,
+      "narration": "By every measure that's supposed to matter — numbers, territory, home ground, supply — this was not a contest. It should have ended with a hundred and sixty-eight foreign bodies in the dirt.",
+      "duration_sec": 15,
+      "visual_cn": "广角图形构图,一小撮披甲剪影只占画面下方一角,其余被压倒性的战士剪影海填满,极端失衡,中间留白分隔。",
+      "prompt_en": "Wide graphic composition, a tiny cluster of armored silhouettes occupying only a small corner of the lower frame, an overwhelming flat mass of silhouetted warriors filling the rest, extreme imbalance, pale negative space separating the two, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 7,
+      "narration": "So Pizarro did the only thing desperate men can do. He set a trap. He hid his cavalry, his foot soldiers, and two small cannons inside the stone buildings ringing the empty plaza. Then he waited.",
+      "duration_sec": 18,
+      "visual_cn": "高角度广角,空旷石广场四周是黑暗建筑立面,阴影门洞里隐约藏着骑兵与火炮剪影,埋伏的寂静,空广场作留白。",
+      "prompt_en": "High-angle wide shot of an empty pale stone plaza ringed by dark building facades, faint hidden silhouettes of horsemen and cannons lurking inside the shadowed doorways, eerie ambush stillness, the empty plaza as large negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 8,
+      "narration": "Atahualpa wasn't worried. Why would he be? A hundred and sixty-eight strangers, far from the sea. He came to meet them almost like a ceremony — thousands of attendants in fine cloth, carrying ceremonial axes and slings, but no army arrayed for battle.",
+      "duration_sec": 21,
+      "visual_cn": "平视广角,盛装随从剪影列队穿过开阔地走来,手持仪式小杖,节庆而非备战,赭色暖调,天空留白。",
+      "prompt_en": "Eye-level wide shot of a long procession of attendant silhouettes in flowing ceremonial dress approaching across open ground, carrying small ceremonial staffs, festive not warlike, warm ochre tones, open sky as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 9,
+      "narration": "As the sun dropped, the emperor entered the square on his golden litter, raised above the crowd, expecting these ragged foreigners to bow.",
+      "duration_sec": 14,
+      "visual_cn": "低角度中广,金轿被抬高过人群剪影进入广场,皇帝居高俯视,暮光,金色点缀,轿上方天空留白。",
+      "prompt_en": "Low-angle medium-wide shot of a golden litter carried high above a crowd of silhouettes into a plaza, the emperor figure raised and looking down, dusk glow, gold accents, open sky above the litter as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 10,
+      "narration": "A priest stepped forward — Friar Vicente de Valverde — holding a Bible. Through a nervous interpreter, he told the god-king to accept a foreign religion and submit to a foreign king across an ocean he had never seen.",
+      "duration_sec": 18,
+      "visual_cn": "平视中景,修士剪影举起小书递向高耸金轿,旁边较小的翻译剪影,皇帝在上,对峙张力,两侧之间留白。",
+      "prompt_en": "Eye-level medium shot of a robed friar silhouette holding up a small book toward the towering litter, a smaller interpreter figure beside him, the emperor high above, charged standoff, negative space between the two sides, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 11,
+      "narration": "Atahualpa had never seen writing in his life. He turned the book over in his hands. He held it to his ear, waiting for it to speak. It said nothing. So he threw it to the ground.",
+      "duration_sec": 18,
+      "visual_cn": "居中特写,双手把小书举到头侧像在倾听,随后书脱手坠向石地、书页散开,关键动作,平面色块,背景留白。",
+      "prompt_en": "Centered close-up of two hands holding a small book up near the head as if listening, the book then dropping toward the stone ground with loose pages, pivotal gesture, bold flat shapes, plain background as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 12,
+      "narration": "That was the excuse Pizarro needed. He gave the signal. One word: Santiago.",
+      "duration_sec": 9,
+      "visual_cn": "戏剧低角度近景,一只披甲拳臂猛然举向空旷天空,阴影中的人发出信号,凝固的一刻,大片天空留白。",
+      "prompt_en": "Dramatic low-angle close shot of a single armored arm and fist raised sharply against a stark sky, a shadowed figure giving a signal, tense frozen instant, strong empty sky as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 13,
+      "narration": "The cannons fired into the packed crowd. Smoke, fire, and a sound of thunder no one in this empire had ever heard before.",
+      "duration_sec": 15,
+      "visual_cn": "广角,黑暗建筑边缘骤然喷出烟火射入密集人群剪影,人群惊退,震撼混乱,赭色火光对深teal阴影,烟雾留白。",
+      "prompt_en": "Wide shot of a sudden burst of smoke and fire erupting from a dark building edge into a dense crowd of silhouettes, figures recoiling, shock and chaos, ochre flash against teal shadow, smoke as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 14,
+      "narration": "Then the doors burst open. Horsemen poured out — and horses were creatures no one in the Americas had ever seen. To the Inca, these were monsters: half-man, half-beast, wrapped in shining metal.",
+      "duration_sec": 19,
+      "visual_cn": "动态广角,披甲骑兵剪影从黑门洞冲入广场,战马腾跃,扬尘,人群剪影四散惊恐,动感与恐惧,尘土留白。",
+      "prompt_en": "Dynamic wide shot of armored horsemen silhouettes charging out of dark doorways into an open plaza, rearing horses, kicked-up dust, crowd silhouettes scattering in panic, motion and terror, pale dust as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 15,
+      "narration": "What followed wasn't a battle. It was slaughter. Cotton armor and wooden clubs against Toledo steel. The Inca were packed so tight they couldn't run. In a few hours, the square ran red.",
+      "duration_sec": 19,
+      "visual_cn": "高角度广角,挤满广场的人群剪影被围住无路可逃,披甲剪影穿插其中,克制不血腥但沉重压抑,深teal阴影,少量留白。",
+      "prompt_en": "High-angle wide shot of a packed plaza of crowd silhouettes hemmed in with no escape, armored figures moving through them, restrained and somber rather than gory, heavy oppressive mood, deep teal shadow, sparse negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 16,
+      "narration": "His bodyguards died around him to the last man, many holding up the golden litter with their shoulders even as their arms were cut away. And Atahualpa — the living god — was dragged down and taken alive.",
+      "duration_sec": 19,
+      "visual_cn": "中景,随从剪影倒在金轿四周仍以肩支撑,皇帝剪影被从轿上拽下,悲壮肃穆,金轿为焦点,周围留白。",
+      "prompt_en": "Medium shot of attendant silhouettes falling around a golden litter while still holding it up on their shoulders, the emperor figure being pulled down from it, tragic and solemn, the gold litter as focal point, negative space around, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 17,
+      "narration": "When the sun went down, around seven thousand Inca lay dead. Spanish dead: none. In a single afternoon, the largest empire on Earth had been beheaded.",
+      "duration_sec": 16,
+      "visual_cn": "高角度广角,入夜的广场寂静狼藉,远处几点火把光,沉重的空,余波,大片深色留白,深teal夜色。",
+      "prompt_en": "High-angle wide shot of a plaza at nightfall, quiet and strewn, a few distant points of torchlight, heavy emptiness, silent aftermath, large dark negative space, deep teal night palette, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 18,
+      "narration": "They held the emperor for ransom — a room filled once with gold, twice with silver. The Inca delivered it. The Spanish took the gold, and executed him anyway. The empire never recovered.",
+      "duration_sec": 18,
+      "visual_cn": "平视中广,石室渐渐堆满金银器皿,搬运工剪影送来财宝,披甲卫兵剪影看守,贪婪与背叛,金色暖光,上方裸墙留白。",
+      "prompt_en": "Eye-level medium-wide shot of a stone room slowly filling with stacked gold vessels and silver, porter silhouettes bringing in treasure while armored guard silhouettes watch, atmosphere of greed and betrayal, warm gold glow, bare wall above as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 19,
+      "narration": "So back to the question. How? Part of the answer you already saw. Steel. Swords and armor against bronze, wood, and cloth — a Spaniard could fight all day and barely get a scratch.",
+      "duration_sec": 20,
+      "visual_cn": "居中平面对比静物,一侧锋利钢剑与板甲的硬朗剪影,另一侧青铜斧、木棒、棉甲软形,材质对比,海报式布局,空场留白。",
+      "prompt_en": "Centered flat comparative still life, on one side a sharp steel sword and plate as crisp hard silhouettes, on the other a bronze axe, wooden club and soft cloth armor, clear material contrast, poster layout, plain field as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 20,
+      "narration": "Part of it was the horses — speed and terror combined, animals that let a few dozen riders cut through thousands on foot.",
+      "duration_sec": 14,
+      "visual_cn": "广角,一名披甲骑兵剪影冲穿步兵剪影之海,孤骑压倒人群,尘土暮光,动感,尘土留白。",
+      "prompt_en": "Wide shot of a single armored horseman silhouette cutting through a sea of foot-soldier silhouettes, the lone rider dominating the mass, dust and dusk light, dynamic, pale dust as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 21,
+      "narration": "And the guns. Not many, not accurate. But the noise, the smoke, the sheer shock of them shattered the will of men who had no idea what they were facing.",
+      "duration_sec": 14,
+      "visual_cn": "居中概念海报,一支火枪剪影喷出巨大烟团,边缘隐约人群剪影惊退,强调声响与震慑,大烟团留白。",
+      "prompt_en": "Centered conceptual poster shot of a single gun silhouette emitting a large bold burst of smoke, faint crowd silhouettes recoiling at the edges, emphasis on noise and shock over damage, the large smoke shape as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 22,
+      "narration": "But the quietest weapon was the strangest one. Writing. Pizarro himself couldn't read. But his civilization could. He had heard exactly how, just a decade earlier, Cortes had seized the Aztec emperor in the very same way. Atahualpa had no written word — no way to know that this trap had already been sprung once before. He walked into a script that had been written without him.",
+      "duration_sec": 27,
+      "visual_cn": "居中分屏,一半是成排印刷书页与一封信的平面形,带极淡的征服远景;另一半是悬挂的结绳quipu,信息差隐喻,均衡海报,分界留白。",
+      "prompt_en": "Centered split composition, on one half rows of printed pages and a written letter as flat shapes with a faint distant scene of conquest, on the other half a hanging knotted quipu cord, metaphor of information asymmetry, balanced poster layout, plain divide as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 23,
+      "narration": "Steel, horses, guns, writing. The visible weapons. That's the answer most people stop at. But here's the part that should unsettle you.",
+      "duration_sec": 13,
+      "visual_cn": "居中海报,一排四个平面图标:钢剑、马、火枪、书页;一缕阴影触须从一侧悄悄伸向它们,暗示隐藏的第五样,背景留白,不祥。",
+      "prompt_en": "Centered poster composition of four bold flat icons in a row, a steel sword, a horse, a gun and a written page, with a faint creeping shadow tendril entering from one edge toward them, hinting at a hidden fifth force, plain background as negative space, ominous, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 24,
+      "narration": "Years before Pizarro ever reached the Andes, something else had already arrived ahead of him. Not a soldier. A sickness — racing down the mountains faster than any army, passed from village to village, long before anyone here had laid eyes on a European.",
+      "duration_sec": 22,
+      "visual_cn": "平视广角,空无一人的安第斯石村梯田顺山而下,寂静,一缕苍白薄雾像缓流顺村而下,不祥静止,顶部天空大留白。",
+      "prompt_en": "Eye-level wide shot of deserted Andean stone village terraces descending a mountainside, empty and silent, a single thin ribbon of pale mist flowing downhill through the village like a slow current, ominous stillness, large empty sky as negative space at top, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 25,
+      "narration": "It killed Atahualpa's father, the old emperor. It killed his chosen heir. And their deaths are exactly what threw the empire into the civil war that Atahualpa had only just won — which is the only reason he was sitting at Cajamarca, exhausted and divided, on the day Pizarro arrived.",
+      "duration_sec": 23,
+      "visual_cn": "对称广角,前景中央一具空王座/灵柩剪影,身后远处山脊上两支小小对峙的军队剪影,暗示继位之战,肃穆静止,天空留白。",
+      "prompt_en": "Symmetrical wide shot of an empty royal throne and bier silhouette in the foreground center, two small opposing army silhouettes facing off on distant ridges behind, implying a succession war, somber and still, pale sky as negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    },
+    {
+      "id": 26,
+      "narration": "The Spanish fired cannons that afternoon. But the weapon that truly destroyed the Inca had landed years earlier — carried silently in the breath and the blood of men — and it had already begun killing before a single European set foot on their land. What was it? And why was it the Spanish who carried it... while the Inca had nothing to send back?",
+      "duration_sec": 26,
+      "visual_cn": "极广远景向后拉,辽阔空寂的安第斯山脉被薄雾笼罩,只有山脊与雾、无人,深沉静默与未解之谜,留白主导。",
+      "prompt_en": "Extreme wide shot pulling back across vast empty Andes mountain ranges wrapped in drifting mist, uninhabited with only ridgelines and mist, deep silence and unresolved mystery, contemplative cliffhanger mood, expansive sky and mist as dominant negative space, flat textured screenprint / risograph illustration, limited 3-color palette of deep teal, ochre and cream, bold flat silhouettes, visible grain texture, strong negative space, conceptual poster look --ar 16:9"
+    }
+  ]
+}
